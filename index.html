@@ -23,11 +23,114 @@
 </head>
 
 <body>
+<div class="headerCard">
+  <h1 class="textHeader1"> QCM interactif</h1>
+  <p class="textHeader2">Testez vos connaissances avec ce questionnaire de 10 questions. Sélectionnez une réponse par question puis validez votre quiz.</p>
+</div>
+<div class="formPlace">
+  <div class="targetNumber">
+    <p>1</p>
+  </div>
+  <p class="questionForm">Quel est le langage de base pour structurer une page web ?</p>
+  <div class="responseList">
+    <div class="response">
+      <p>CSS</p>
+    </div>
+    <div class="response">
+      <p>HTML</p>
+    </div>
+    <div class="response">
+      <p>JavaScript</p>
+    </div>
+    <div class="response">
+      <p>PHP</p>
+    </div>
+  </div>
+  <hr >
+  <div class="buttonStyle">
+    <div class="buttonLeft">
+      <p> Question précédente </p>
+    </div>
+    <div class="buttonRight">
+      <p>Question suivante</p>
+    </div>
+  </div>
+</div>
 
-  <!-- Add your site or application content here -->
-  <p>Hello world! This is HTML5 Boilerplate.</p>
-  <script src="js/app.js"></script>
+<script>
+  const questions = [
+    {
+      question: "Quel est le langage de base pour structurer une page web ?",
+      choices: ["CSS", "HTML", "JavaScript", "PHP"],
+      correct: 1,
+      explanation: "HTML permet de structurer le contenu d'une page web."
+    },
+    {
+      question: "Quel langage permet de styliser une page web ?",
+      choices: ["HTML", "PHP", "CSS", "Java"],
+      correct: 2,
+      explanation: "CSS est utilisé pour la mise en forme et le design."
+    },
+    {
+      question: "Quel langage s'exécute dans le navigateur ?",
+      choices: ["PHP", "Python", "JavaScript", "C++"],
+      correct: 2,
+      explanation: "JavaScript est exécuté côté client dans le navigateur."
+    },
+    {
+      question: "Quelle balise HTML permet de créer un lien ?",
+      choices: ["<link>", "<a>", "<href>", "<url>"],
+      correct: 1,
+      explanation: "La balise <a> permet de créer des liens hypertextes."
+    },
+    {
+      question: "Quel attribut HTML est utilisé pour ajouter une image ?",
+      choices: ["src", "href", "alt", "link"],
+      correct: 0,
+      explanation: "L’attribut src indique le chemin de l’image."
+    },
+    {
+      question: "Quel sélecteur CSS cible une classe ?",
+      choices: ["#", ".", "*", "@"],
+      correct: 1,
+      explanation: "Le point (.) permet de cibler une classe en CSS."
+    },
+    {
+      question: "Quelle propriété CSS permet de changer la couleur du texte ?",
+      choices: ["background-color", "text-style", "color", "font-color"],
+      correct: 2,
+      explanation: "La propriété color définit la couleur du texte."
+    },
+    {
+      question: "Quelle instruction permet de déclarer une variable en JavaScript ?",
+      choices: ["var", "let", "const", "Toutes les réponses"],
+      correct: 3,
+      explanation: "var, let et const permettent tous de déclarer une variable."
+    },
+    {
+      question: "Quel événement JavaScript est déclenché lors d'un clic ?",
+      choices: ["onhover", "onchange", "onclick", "onsubmit"],
+      correct: 2,
+      explanation: "L’événement onclick est déclenché lors d’un clic."
+    },
+    {
+      question: "À quoi sert le DOM en JavaScript ?",
+      choices: [
+        "Créer des bases de données",
+        "Structurer le CSS",
+        "Manipuler les éléments HTML",
+        "Compiler le JavaScript"
+      ],
+      correct: 2,
+      explanation: "Le DOM permet à JavaScript de manipuler le contenu HTML."
+    }
+  ];
 
+
+  let currentQuestion = 0;
+  let userAnswers = new Array(questions.length).fill(null);
+</script>
+<script src="js/app.js"></script>
 </body>
 
 </html>
